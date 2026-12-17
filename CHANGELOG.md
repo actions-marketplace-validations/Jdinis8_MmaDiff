@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.0
+
+- Select two saved notebooks in VS Code Explorer to compare them without Git.
+- Refresh open diffs when notebooks are saved or staged.
+- Add Marketplace search terms, a real editor preview and release automation.
+
+## 1.2.2
+
+- Set public visibility in the VS Code Marketplace package.
+
 ## 1.2.1
 
 - Restore the Git Source Control right-click menu in VS Code.
